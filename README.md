@@ -33,7 +33,7 @@ This project is a Flutter application with two screens — a Login page and a Re
 
 1. Clone this repository
    ```
-   git clone <your-repo-url>
+   git clone https://github.com/pujanrasaili/login_register_app.git
    ```
 2. Open the project folder in Android Studio (or VS Code)
 3. Get the dependencies
