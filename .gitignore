@@ -46,3 +46,8 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Visual Studio and .NET build output
+.vs/
+login_register_app/obj/
+login_register_app/bin/
